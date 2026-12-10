@@ -50,3 +50,5 @@ producto1.vender(2)
 
 print("\n===== STOCK ACTUALIZADO =====")
 producto1.mostrar_informacion()
+
+input("\nPresiona ENTER para salir...")
