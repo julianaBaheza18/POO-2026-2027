@@ -58,8 +58,7 @@ Archivos: "main.py" y "mascota.py".
   - "mascota.py"
 - "README.md"
 
-**5. Reflexión
-**
+**5. Reflexión**
 Al realizar esta actividad comprendí las diferencias entre la Programación Tradicional y la Programación Orientada a Objetos.
 
 La programación tradicional utiliza variables y funciones para resolver problemas, mientras que la Programación Orientada a Objetos organiza la información mediante clases y objetos.
