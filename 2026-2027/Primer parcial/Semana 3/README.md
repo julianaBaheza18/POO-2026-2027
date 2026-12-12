@@ -6,8 +6,8 @@
 
 **Tema:** Técnicas de programación.
 
-**1. Descripción del proyecto
-**
+**1. Descripción del proyecto**
+
 El presente proyecto tiene como finalidad comparar dos enfoques de programación mediante el desarrollo de un sistema de gestión de mascotas utilizando Python.
 
 Se desarrollaron dos programas que permiten registrar y mostrar información básica de una mascota, como su nombre, especie y edad.
