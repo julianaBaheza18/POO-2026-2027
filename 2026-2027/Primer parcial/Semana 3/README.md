@@ -12,7 +12,7 @@ El presente proyecto tiene como finalidad comparar dos enfoques de programación
 
 Se desarrollaron dos programas que permiten registrar y mostrar información básica de una mascota, como su nombre, especie y edad.
 
-2. Programa de Programación Tradicional
+**2. Programa de Programación Tradicional**
 
 Se desarrolló una solución utilizando variables y funciones, sin emplear clases ni objetos.
 
