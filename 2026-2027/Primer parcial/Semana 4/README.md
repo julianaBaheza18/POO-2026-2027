@@ -92,4 +92,4 @@ Mediante esta actividad pude comprender cómo se relacionan las clases y los obj
 - Paradigma: Programación Orientada a Objetos.
 - Editor y plataforma de desarrollo: GitHub.
 - Control y publicación del proyecto: GitHub.
--
+
